@@ -375,7 +375,7 @@
     align-items: center;
     width: 100%;
     height: 50%;
-    background: url("../src/images/path-transparent.webp") center / cover no-repeat;
+    background: url("../src/images/path-t.webp") center / cover no-repeat;
 }
 
 .feature-row:last-child {
@@ -385,7 +385,7 @@
     align-items: center;
     width: 100%;
     height: 50%;
-    background: url("../src/images/beach-transparent.webp") center / cover no-repeat;
+    background: url("../src/images/beach-t.webp") center / cover no-repeat;
 }
 
 @media (min-width: 768px) {
@@ -662,7 +662,7 @@
     height: 1451px;
     background:
         linear-gradient(rgba(0, 0, 0, 0.707), rgba(0, 0, 0, 0.579)),
-        url("../src/images/7a0fde2683deff59c7a0d5c9bef203d42a884db9.webp");
+        url("../src/images/path_phalmas.webp");
     background-size: cover;
     background-position: center;
 }
